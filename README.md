@@ -7,9 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://t.me/USERNAME"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:you@mail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/ibragim-gatiyatullin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="gatiatullinibragim28@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ### 👨‍💻 Обо мне
@@ -25,9 +24,9 @@
 ### 🚀 Проекты
 | Проект | Описание | Стек |
 |---|---|---|
-| [Notification Service](https://github.com/USERNAME/...) | Сервис уведомлений | Go / Python |
-| [Auto-Recruiter](https://github.com/USERNAME/...) | ... | ... |
-| [KBTU Bot](https://github.com/USERNAME/...) | Telegram-бот для KBTU | Python |
+| [Notification Service](https://github.com/gatiyatullin-ibragim/backend_for_highload.git) | Сервис уведомлений | Go / Python |
+| [Auto-Recruiter]([https://github.com/USERNAME/...](https://github.com/gatiyatullin-ibragim/auto-recruiter.git)) | ... | ... |
+| [KBTU Bot]([https://github.com/USERNAME/...](https://github.com/SOWcd/KBTUapp.git)) | Telegram-бот для KBTU | Python |
 
 ### 🐍 Активность
 <picture>
