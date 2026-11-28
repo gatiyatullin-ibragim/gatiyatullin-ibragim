@@ -124,16 +124,9 @@ Telegram Mini App + бот для студентов KBTU: события, кл�
 
 ## 📊 Статистика
 
-<!-- Карточки генерирует .github/workflows/profile-cards.yml раз в день -->
+<!-- Дашборд (lowlighter/metrics) и змейку генерирует .github/workflows/profile-cards.yml раз в день -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gatiyatullin-ibragim/gatiyatullin-ibragim/main/profile/stats-dark.svg" />
-    <img height="170" src="https://raw.githubusercontent.com/gatiyatullin-ibragim/gatiyatullin-ibragim/main/profile/stats-light.svg" alt="GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gatiyatullin-ibragim/gatiyatullin-ibragim/main/profile/top-langs-dark.svg" />
-    <img height="170" src="https://raw.githubusercontent.com/gatiyatullin-ibragim/gatiyatullin-ibragim/main/profile/top-langs-light.svg" alt="Top languages" />
-  </picture>
+  <img width="100%" src="https://raw.githubusercontent.com/gatiyatullin-ibragim/gatiyatullin-ibragim/main/profile/metrics.svg" alt="GitHub metrics" />
 </p>
 
 <p align="center">
