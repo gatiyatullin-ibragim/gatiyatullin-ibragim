@@ -1,8 +1,5 @@
 
-<!-- ===================== BANNER ===================== -->
-<p align="center">
-  <img src= "blob:https://ca.pinterest.com/db5650be-2159-42dd-a8ba-3b4b5de53b57">
-</p>
+
 
 <p align="center">
   <a href="https://git.io/typing-svg">
