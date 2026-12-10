@@ -108,7 +108,7 @@ const ibragim = {
   <img src="https://streak-stats.demolab.com?user=gatiyatullin-ibragim&theme=github-dark-blue&hide_border=true&background=0D1117" width="70%" />
 </p>
 
-label=Profile%20views&color=a371f7&style=flat-square" />
-</p>
+
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a371f7,50:3b2a6b,100:0d1117&height=120&section=footer" width="100%" />
