@@ -108,16 +108,7 @@ const ibragim = {
   <img src="https://streak-stats.demolab.com?user=gatiyatullin-ibragim&theme=github-dark-blue&hide_border=true&background=0D1117" width="70%" />
 </p>
 
-<!-- ===================== TROPHIES ===================== -->
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=gatiyatullin-ibragim&theme=onedark&no-frame=true&no-bg=true&margin-w=6&row=2&column=4" />
-</p>
-
-<!-- ===================== FOOTER ===================== -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gatiyatullin-ibragim&label=Profile%20views&color=a371f7&style=flat-square" />
+label=Profile%20views&color=a371f7&style=flat-square" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a371f7,50:3b2a6b,100:0d1117&height=120&section=footer" width="100%" />
