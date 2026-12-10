@@ -23,7 +23,6 @@ const ibragim = {
     location: "Almaty, Kazakhstan 🇰🇿",
 
     building: [
-        "NEXUS — IoT ecosystem (ESP32 + Go)",
         "Backend services & Telegram bots"
     ],
 
@@ -38,7 +37,7 @@ const ibragim = {
         backend:  ["Go", "Python", "Django", "DRF", "FastAPI", "Java"],
         frontend: ["React", "TypeScript", "JavaScript"],
         iot:      ["ESP32", "Arduino", "C++", "PlatformIO", "MQTT"],
-        database: ["PostgreSQL"],
+        database: ["PostgreSQL", "MongoDB", "SQlite","MariaDB"],
         tools:    ["Docker", "Git", "Linux"]
     }
 };
@@ -59,8 +58,8 @@ const ibragim = {
 
 <p align="center">
   <a href="https://linkedin.com/in/ibragim-gatiyatullin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://t.me/mamba_kb"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+  <a href="gatiyatullinibragim@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/gatiyatullin-ibragim"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
@@ -68,14 +67,11 @@ const ibragim = {
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,python,django,fastapi,java,cpp,js,ts,react,html,css,postgres,docker,linux,git,github,arduino,vscode,bash,postman&perline=10&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=go,python,django,fastapi,java,cpp,js,ts,Distributed systems,grpc,react,html,css,postgres,docker,linux,git,github&perline=10&theme=dark" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white" />
-  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" />
   <img src="https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
   <img src="https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
@@ -86,7 +82,6 @@ const ibragim = {
 
 | Project | Description | Stack |
 |---|---|---|
-| 🌐 **NEXUS** *(in progress)* | IoT ecosystem: ESP32/Arduino devices with their own firmware feeding one shared backend that collects, processes and visualizes data | Go · PostgreSQL · MQTT · React · TS · Docker |
 | 🔔 **Notification Service** | Backend service for delivering notifications | Python · Go |
 | 🤖 **Auto-Recruiter** | Automated recruiting assistant | Python · AI |
 | 🎓 **KBTU Bot** | Telegram bot for the KBTU University Development Team | Python |
