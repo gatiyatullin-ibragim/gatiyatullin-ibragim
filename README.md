@@ -1,7 +1,7 @@
 
 <!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b2a6b,100:a371f7&height=200&section=header&text=IBRAGIM%20GATIYATULLIN&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20Go%20%26%20Python%20%7C%20IoT%20%2F%20ESP32%20%7C%20KBTU%20Student&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+  <img src= "blob:https://ca.pinterest.com/db5650be-2159-42dd-a8ba-3b4b5de53b57">
 </p>
 
 <p align="center">
